@@ -1,21 +1,4 @@
-<img style="width: 100%;" src="header.svg" alt="greeting gif"/>
-
-## Curiosity & Determination
-
-<a href="https://wakatime.com/@018dd211-b1fc-4a37-9172-f06c7f1fa85d">
-  <img src="https://wakatime.com/badge/user/018dd211-b1fc-4a37-9172-f06c7f1fa85d.svg" alt="Wakatime">
-</a>
-
-<a href="https://github.com/areid987/areid987">
-  <img src="https://img.shields.io/github/commit-activity/y/areid987/areid987" alt="GitHub commit activity">
-</a>
-
-<hr />
-
-<a href="https://second.me/reid_the_architect/avatar/a95955e09334" />
-<a href="https://magine.cloud/api/github-card?user=AReid987&theme=synthwave">
-  <img src="https://magine.cloud/api/github-card?user=AReid987&theme=synthwave" alt="AReid987's GitHub Stats" width="100%" />
-</a>
+[![areid987's Magine Stats](https://magine.cloud/api/github-card?user=areid987)](https://magine.cloud/api/github-card?user=areid987)
 
 [![AReid987's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=AReid987&theme=react-dark)](https://github.com/AReid987/github-readme-activity-graph)
 
